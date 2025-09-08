@@ -1,0 +1,17 @@
+<resources>
+    <!--Enrutamiento-->
+    <string name="app_name">Activity</string>
+    <string name="passwordReset">Recupera tu contraseña</string>
+    <string name="Register">Registrate</string>
+
+    <!--Texto-->
+    <string name="title">Music Extreme</string>
+    <string name="info">La aventura está por iniciar, por favor inicia sesión</string>
+    <string name="info2">Inicia una nueva aventura con MusicExtreme, y descubre una nueva forma de ver el mundo</string>
+    <string name="name">Monica Murcia</string>
+    <string name="google">Ingresa con Google</string>
+
+    <!--Botones-->
+    <string name="login">Ingresar</string>
+    <string name="start">Comienza</string>
+</resources>
