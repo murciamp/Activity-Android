@@ -39,7 +39,7 @@
         android:layout_width="199dp"
         android:layout_height="56dp"
         android:layout_marginEnd="72dp"
-        android:background="#FFFFFF"
+        android:background="@drawable/rounded_tv"
         android:backgroundTint="#FFFFFF"
         android:ems="10"
         android:fontFamily="arial"
@@ -60,10 +60,9 @@
             android:id="@+id/idUser"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="#FFFFFF"
+            android:background="@drawable/rounded_tv"
             android:backgroundTint="#FFFFFF"
             android:fontFamily="arial"
-            android:hint=""
             android:inputType="text"
             android:text=""
             android:textColor="@color/black" />
@@ -85,6 +84,7 @@
         android:layout_height="60dp"
         android:backgroundTint="#F6814B"
         android:text="@string/login"
+        app:strokeWidth="3dp"
         android:textSize="22sp"
         tools:layout_editor_absoluteX="94dp"
         tools:layout_editor_absoluteY="502dp" />

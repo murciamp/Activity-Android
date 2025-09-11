@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="black">#FF000000</color>
-    <color name="whith">#FFFFFFFF</color>
+    <color name="width">#FFFFFFFF</color>
     <color name="orange">#F6814b</color>
     <color name="gray">#E6E6E6</color>
     <color name="blue">#223962</color>
